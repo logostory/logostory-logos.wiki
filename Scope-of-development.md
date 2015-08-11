@@ -4,7 +4,7 @@
 User Management
 * 사용자 등록/수정/삭재
 
-#### 한좌민
+#### 한좌민 (jwaminhan@gmail.com)
 Product Management
 * 커피 메뉴 등록/수정/삭제
 
@@ -12,6 +12,6 @@ Product Management
 Booking Management
 * 커피숍 자리 예약 등록/수정/삭제
 
-#### 선영석(david99.sun@gmail.com)
+#### 선영석 (david99.sun@gmail.com)
 Event Management
 * 행사/공지 등록/수정/삭제
