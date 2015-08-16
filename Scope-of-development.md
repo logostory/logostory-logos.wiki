@@ -8,7 +8,7 @@ User Management
 Product Management
 * 커피 메뉴 등록/수정/삭제
 
-#### 심혜정 (rrrshin261@naver.com)
+#### 신혜정 (rrrshin261@naver.com)
 Booking Management
 * 커피숍 자리 예약 등록/수정/삭제
 
