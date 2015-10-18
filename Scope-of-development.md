@@ -2,7 +2,8 @@
 
 #### 손다연 (dadole@naver.com)
 User Management
-* 사용자 등록/수정/삭재
+* 사용자 등록/수정/삭제
+* 고객 및 직원 관리
 
 #### 한좌민 (jwaminhan@gmail.com)
 Product Management
