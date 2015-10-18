@@ -7,7 +7,9 @@ User Management
 
 #### 한좌민 (jwaminhan@gmail.com)
 Product Management
-* 커피 메뉴 등록/수정/삭제
+* (backoffice) 메뉴 등록/수정/삭제/활성화여부 기능 구현
+* (front) 신메뉴, 음료메뉴, 디저트메뉴 로 분류해서 게시물 보여주기
+* (front) 신메뉴의 게시물은 레이아웃을 다르게 보여주기(크게)
 
 #### 신혜정 (rrrshin261@naver.com)
 Booking Management
