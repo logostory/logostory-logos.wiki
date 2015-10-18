@@ -15,3 +15,6 @@ Booking Management
 #### 선영석 (david99.sun@gmail.com)
 Event Management
 * 행사/공지 등록/수정/삭제
+* 행사/공지 결과 화면 front에 나타내기
+* 현재 display 될 공지 선택하기
+* - 공지 시케줄링 기능
