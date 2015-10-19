@@ -2,13 +2,13 @@
 
 #### 손다연 (dadole@naver.com)
 User Management
-* (backoffice)
-* 사용자 등록/수정/삭제
-* 고객 및 직원 리스트 출력 및 승인 관리
+* backoffice
+  사용자 등록/수정/삭제
+  고객 및 직원 리스트 출력 및 승인 관리
 
-* (front)
-* 로그인 시 프로필 출력
-* 사장 로그인 시 관리 페이지로 이동 / 고객 및 직원은 메인 페이지
+* front
+  로그인 시 프로필 출력
+  사장 로그인 시 관리 페이지로 이동 / 고객 및 직원은 메인 페이지
 
 #### 한좌민 (jwaminhan@gmail.com)
 Product Management
